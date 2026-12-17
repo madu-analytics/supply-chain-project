@@ -36,35 +36,25 @@ O objetivo deste projeto é centralizar os dados dispersos, calcular os principa
 │   └── (prints das telas do dashboard)
 └── README.md
 
----
-
-## Estrutura da Base de Dados
+Estrutura da Base de Dados
 A planilha foi dividida em 3 abas principais, cobrindo o recorte de 07/2026 a 12/2026:
-
 Pedidos_Outbound (100 registros): Histórico de expedição, datas prometidas vs. reais, CD de origem, região de destino, transportadora, valor do pedido, custo de frete e cálculo de OTIF (On Time In Full).
-
 Recebimentos_Inbound (60 registros): Desempenho dos 6 fornecedores, comparando Lead Time previsto vs. real, divergências/avarias e atrasos no recebimento nos CDs.
-
 Estoque_SKU (30 registros): Posição de estoque por produto e CD, estoque mínimo, custo unitário, vendas dos últimos 6 meses, status de ruptura/excesso e cobertura de estoque (em meses).
 
 Principais KPIs Monitorados
 OTIF (On Time In Full): % de pedidos entregues no prazo e com quantidade completa.
-
 Atraso Médio de Entrega (Outbound): Média de dias de atraso nos pedidos fora do prazo.
-
 Custo de Frete (%): Peso do frete em relação ao valor total do pedido.
-
 Lead Time Real vs. Previsto (Inbound): Desempenho de entrega dos fornecedores.
-
 Taxa de Divergência/Avaria: % de lotes recebidos com falta ou avaria.
-
 Cobertura de Estoque (Meses): Duração estimada do estoque atual com base na média mensal de vendas.
 
 Diagnóstico e Principais Insights
 ...
 
 Dashboard (Power BI)
-(...)
+...
 
 Autora
 Marília Eduarda
