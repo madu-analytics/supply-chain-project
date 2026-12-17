@@ -32,4 +32,6 @@ O objetivo deste projeto é centralizar os dados dispersos, calcular os principa
 │   └── veloce_supply_chain.xlsx   # Base de dados tratada (jul–dez/2026)
 ├── power_bi/
 │   └── veloce_dashboard.pbix      # Dashboard interativo no Power BI (em breve)
+├── imagens/
+│   └── (prints das telas do dashboard)
 └── README.md
