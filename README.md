@@ -36,7 +36,9 @@ O objetivo deste projeto é centralizar os dados dispersos, calcular os principa
 │   └── (prints das telas do dashboard)
 └── README.md
 
-Estrutura da Base de Dados
+---
+
+## Estrutura da Base de Dados
 A planilha foi dividida em 3 abas principais, cobrindo o recorte de 07/2026 a 12/2026:
 
 Pedidos_Outbound (100 registros): Histórico de expedição, datas prometidas vs. reais, CD de origem, região de destino, transportadora, valor do pedido, custo de frete e cálculo de OTIF (On Time In Full).
